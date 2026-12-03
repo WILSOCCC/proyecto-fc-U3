@@ -81,3 +81,45 @@ Nuestro objetivo es añadir transferencias interbancarias como una nueva forma d
 - **Otras formas de pago:** No se desarrollará soporte para pagos con tarjeta de crédito/débito, PayPal u otras plataformas.
 - **Control de inventario:** El sistema registrará lo vendido por transferencia, pero no controlará el inventario real ni las compras hechas en efectivo.
 - **Aplicación móvil nativa:** El sistema será estrictamente web, por lo que no se desarrollarán aplicaciones para iOS o Android; el usuario dependerá de su navegador web y conexión a internet.
+
+### Organizacion de actividades
+
+ **Analisis**:Revision de requerimiento
+
+ **Diseño**:Elaboracion de diagramas y bocetos
+
+ **Frontend**:desarollo de la interfaz de usuario
+
+ **Backend**:Desarollo de la logica y los servicios
+
+ **Integracion**: unir frontend y backend
+
+ **Pruebas**:verificar que el sistema funcione correctamente
+
+**Documentacion**:registrar los resultados
+
+**Analisis**:Revision de requerimiento
+
+ **Diseño**:Elaboracion de diagramas y bocetos
+
+
+## Organizacion y priorizacion de actividades
+ Crear fomulario web:alta
+ crear base de datos:alta
+ implementar seleccion de productos:alta
+ implementar calculo del total:alta
+ Realizar pruebas:media
+ Mejora visual:baja
+ documentacion:baja
+
+ ## Distribucion de responsbilidades
+
+Willbert Yussef Solis Cruz :base de datos,gestion del proyecto y panel de administracion
+Daniel  Josias Chan Osalde: desarrollo de formulario, seleccion de productos y calcuco del total
+Guillermo de Jesus Canto Dzul:Diseño de diagramas,documentacion y pruebas
+
+## modificaciones del proyecto
+actualmente no se requieren modificaciones importantes respecto a la actividad 11, ya que la simplicidad y alcance del proyecto sigue siendo adecuado  para el tiempo disponible y cumple el objetivo final de incorporar pagos por transferencia mediante el codigo qr
+
+## Conclusion
+la propuesta presentada nos permitio ver como se planifica de manera estructurada el desarrollo de una propuesta,en nuestro caso una aplicacion web para pagos por trasferencia bancaria en la tienda escolar.Los diagramas que utilizamos representan el funcionamiento del sistema,los requerimientos se encuentran cubiertos por el diseño y la distribucion de actividades permite una ejecucion organizada del proyecto.
